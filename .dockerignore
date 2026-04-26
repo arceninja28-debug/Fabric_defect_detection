@@ -1,0 +1,10 @@
+.venv
+env
+data
+dataset
+Fabric Defect Dataset.v3i.coco
+__pycache__
+*.pyc
+.git
+.cursor
+*.tar
